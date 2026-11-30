@@ -10,7 +10,7 @@ workflows:
         distribution_type: app_store
         bundle_identifier: sa.rawq.app
       node: 20
-      xcode: latest
+      xcode: 26.6
       cocoapods: default
     scripts:
       - name: Install packages
